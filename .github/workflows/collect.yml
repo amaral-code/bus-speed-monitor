@@ -1,0 +1,55 @@
+name: Collect
+
+on:
+  schedule: # working days, Brasília time: 05:20 to 10:50 and 14:20 to 19:50
+    - cron: "20 8 * * 1-5"
+    - cron: "20 17 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      hours:
+        description: How long to collect
+        default: "0.2"
+
+permissions:
+  contents: write
+  actions: write
+
+concurrency:
+  group: collect
+
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 355
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.13"
+          cache: pip
+      - run: pip install -r requirements.txt
+      - name: One request a minute
+        run: python -m collect.run rio --hours ${{ inputs.hours || '5.4' }}
+      - name: Requests that failed
+        run: grep -vc ",ok," data/raw/rio/requests.csv || true
+      - name: Keep the positions for 30 days
+        uses: actions/upload-artifact@v7
+        with:
+          name: positions-${{ github.run_id }}
+          path: data/raw/rio
+          retention-days: 30
+      - run: git pull --rebase
+      - run: python -m analysis.speed rio
+      - run: python -m dashboard.build
+      - run: pytest -q
+      - name: Save the speeds and publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git add data/speed dashboard/data.json
+          git diff --cached --quiet && echo "nothing new" && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "Velocidades de $(TZ=America/Sao_Paulo date '+%F, até %Hh%M')"
+          git push
+          gh workflow run pages.yml
