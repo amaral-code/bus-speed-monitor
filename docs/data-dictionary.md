@@ -27,4 +27,4 @@ Speed is always `km / hours`. Times are in Brasília time.
 | `corridor_by_hour.csv` | Speed by corridor and hour |
 | `segments.csv` | Speed of each stretch, `typical` speed of the corridor, `buses` in it at any time and `buses_freed` at the typical speed |
 | `against_timetable.csv` | Each line against the plan; `percent` below zero = slower than planned |
-| `peak_effect.csv` | Peak against midday, with 95% interval (when both were collected) |
+| `peak_effect.csv` | Peak against midday, by corridor and direction, with 95% interval |

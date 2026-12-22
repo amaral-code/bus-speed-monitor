@@ -10,13 +10,13 @@
 
 ## Executive summary
 
-First results: 16 thousand km of trips measured on the morning of Tuesday, 22 December 2026, from 7:36 to 9:00. **The afternoon peak is not in this study yet**; the collector is still running.
+91 thousand km of trips measured on Tuesday, 22 December 2026, from 7:36 to 19:08, with one request a minute.
 
-1. **The bus runs at 30 km/h, and the corridor makes the difference.** TransBrasil runs at 39 km/h and TransCarioca at 24, stops included.
-2. **Five stretches, 7 km in total, hold 26 of the 355 buses that are running.** The worst is Bosque da Barra to Terminal Alvorada, at 12 km/h against 29 in the whole TransOeste. At the usual speed of their corridors, 15 of those buses would be free to run more trips.
-3. **The timetable is right for most lines.** Only 3 of 29 are more than 10% slower than planned. Line 67 is the worst, 21% slower.
+1. **The problem is the place, not the hour.** Buses run at 30 km/h in the morning peak, 28 at midday and 29 in the afternoon peak, stops included. The mix of lines changes during the day, and that hides part of the effect. With each line compared only with itself, the afternoon peak is 3% slower than midday and the morning peak is 2% faster.
+2. **Five stretches hold 26 of the 362 buses that run in the afternoon peak**, and 27 of 363 in the morning. At the usual speed of their corridors, 14 of the 26 would be free to run more trips. Two stretches are among the five worst in the morning, at midday and in the afternoon, and both touch Terminal Alvorada. The worst is Bosque da Barra to Terminal Alvorada, at 11 km/h against 28 in the whole TransOeste.
+3. **The timetable is wrong for the same three lines all day.** Lines 42, 67 and 68 are more than 10% slower than planned in the three periods. The other 28 lines of the afternoon peak are not.
 
-**Recommendation:** start with the access to Terminal Alvorada, where two of the five worst stretches meet. Then correct the timetable of lines 67, 68 and 42 instead of asking drivers for a time that the road does not allow.
+**Recommendation:** start with the access to Terminal Alvorada, on both sides. The gain is there all day, so a fix that works only in peak hours, such as a reversible lane or extra agents, would leave part of it behind. Then correct the timetable of lines 42, 67 and 68 instead of asking drivers for a time that the road does not allow.
 
 ## How it works
 
@@ -48,9 +48,10 @@ pytest                         # invented buses with a known speed, no network
 
 ## Limits
 
-- **One morning, three days before Christmas and in the school holidays.** Traffic is probably lighter than usual. Compare with the days added to the dashboard before spending money.
+- **One day, three days before Christmas and in the school holidays.** Traffic is probably lighter than usual, and the peak may be worse in a normal week. Compare with the days added to the dashboard before spending money.
 - Only BRT corridors, which have their own lanes. Buses in mixed traffic are slower.
 - The last 300 m of each corridor and buses that stay parked are left out. Time lost inside a terminal does not appear.
+- The comparison of each line with itself covers 84% of the bus-hours of the afternoon peak, and it has no interval. By corridor and direction, with intervals, 2 of 8 are slower in the afternoon peak than at midday and none in the morning.
 - The study shows where the bus is slow, not why. A stretch can be slow because of traffic lights, crowded stations or a turn.
 - Freed buses assume that a stretch reaches the usual speed of its corridor. It is a ceiling, not a forecast.
 
@@ -62,10 +63,11 @@ Positions: open feed of the BRT, City of Rio de Janeiro ([data.rio](https://www.
 
 **Pergunta:** quais trechos dos corredores de ônibus do Rio devem ser arrumados primeiro?
 
-- Primeiros resultados, na manhã de 22/12/2026, das 7h36 às 9h: o ônibus anda a 30 km/h. A TransBrasil faz 39 e a TransCarioca, 24.
-- Cinco trechos, 7 km no total, seguram 26 dos 355 ônibus em circulação. O pior é Bosque da Barra – Terminal Alvorada, a 12 km/h.
-- Só 3 de 29 linhas andam mais de 10% abaixo do horário planejado.
+- Foram 91 mil km de viagens medidos em 22/12/2026, das 7h36 às 19h08.
+- O problema é o lugar, não a hora: 30 km/h no pico da manhã, 28 ao meio-dia e 29 no pico da tarde. Comparando cada linha com ela mesma, o pico da tarde é só 3% mais lento que o meio-dia.
+- Cinco trechos seguram 26 dos 362 ônibus do pico da tarde. O pior é Bosque da Barra – Terminal Alvorada, a 11 km/h.
+- As linhas 42, 67 e 68 andam mais de 10% abaixo do horário planejado o dia todo.
 
-**Recomendação:** começar pelo acesso ao Terminal Alvorada e corrigir o horário das linhas 67, 68 e 42.
+**Recomendação:** começar pelo acesso ao Terminal Alvorada, com uma solução que funcione o dia inteiro, e corrigir o horário das linhas 42, 67 e 68.
 
-O pico da tarde ainda não entrou: a coleta está em andamento. São Paulo está preparada, mas a fonte pede um token pessoal.
+São Paulo está preparada, mas a fonte pede um token pessoal.
