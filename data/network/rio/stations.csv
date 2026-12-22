@@ -1,0 +1,168 @@
+corridor,piece,order,station,metre
+TransOeste,22,0,Terminal Alvorada,0.0
+TransOeste,22,1,Barra Shopping - Parador,1025.0
+TransOeste,22,2,Parque das Rosas,1933.0
+TransOeste,22,3,Ricardo Marinho,2540.0
+TransOeste,22,4,Riviera,3001.0
+TransOeste,22,5,Afrânio Costa - Teatro Nathalia Timberg,3719.0
+TransOeste,22,6,Paulo Malta Rezende,4348.0
+TransOeste,22,7,Bosque Marapendi,4923.0
+TransOeste,22,8,Terminal Jardim Oceânico,6174.0
+TransOeste,11,0,Santa Cruz,0.0
+TransOeste,11,1,General Olímpio,1103.0
+TransOeste,11,2,Gastão Rangel,1749.0
+TransOeste,11,3,Cajueiros,2318.0
+TransOeste,11,4,Santa Veridiana,3763.0
+TransOeste,11,5,Vendas de Varanda,5696.0
+TransOeste,11,6,Terminal Pingo d'Água,7378.0
+TransOeste,11,7,Magarça,10095.0
+TransOeste,11,8,Mato Alto,14181.0
+TransOeste,11,9,Embrapa,15805.0
+TransOeste,11,10,CTEx.,18332.0
+TransOeste,11,11,Ilha de Guaratiba,20317.0
+TransOeste,11,12,Pontal,22980.0
+TransOeste,11,13,Dom Bosco,23733.0
+TransOeste,11,14,Notre Dame,24664.0
+TransOeste,11,15,Recanto das Garças,25049.0
+TransOeste,11,16,Recreio Shopping,26050.0
+TransOeste,11,17,Guiomar Novaes,26513.0
+TransOeste,11,18,Gilka Machado,27123.0
+TransOeste,11,19,Nova Barra,27709.0
+TransOeste,11,20,Benvindo de Novaes,28220.0
+TransOeste,11,21,Gláucio Gil,29097.0
+TransOeste,11,22,Guignard,29723.0
+TransOeste,11,23,Gelson Fonseca,30149.0
+TransOeste,11,24,Salvador Allende,30829.0
+TransOeste,11,25,Pontões - Barrasul,31934.0
+TransOeste,11,26,Pedra de Itaúna,32802.0
+TransOeste,11,27,Interlagos,33515.0
+TransOeste,11,28,Golfe Olímpico,34065.0
+TransOeste,11,29,Riomar,34614.0
+TransOeste,11,30,Santa Monica Jardins,35482.0
+TransOeste,11,31,Américas Park,36395.0
+TransOeste,11,32,Novo Leblon,37075.0
+TransOeste,11,33,Bosque da Barra,37668.0
+TransOeste,11,34,Terminal Alvorada,39417.0
+TransOeste,17,0,Santa Cruz,0.0
+TransOeste,17,1,General Olímpio,1201.0
+TransOeste,17,2,Gastão Rangel,1847.0
+TransOeste,17,3,Cajueiros,2415.0
+TransOeste,17,4,Cesarão I,3538.0
+TransOeste,17,5,Cesarão II,3922.0
+TransOeste,17,6,Cesarão III,4444.0
+TransOeste,17,7,Vila Paciência,4980.0
+TransOeste,17,8,Três Pontes,5520.0
+TransOeste,17,9,Cesarinho,6400.0
+TransOeste,17,10,31 de Outubro,6917.0
+TransOeste,17,11,Santa Eugênia,7604.0
+TransOeste,17,12,Júlia Miguel,8124.0
+TransOeste,17,13,Parque São Paulo,8712.0
+TransOeste,17,14,Cosmos,9380.0
+TransOeste,17,15,Icurana,10470.0
+TransOeste,17,16,Vilar Carioca,10942.0
+TransOeste,17,17,Inhoaíba - Parque Oeste,11533.0
+TransOeste,17,18,Ana Gonzaga,12186.0
+TransOeste,17,19,São Jorge,12775.0
+TransOeste,17,20,Pina Rangel,13744.0
+TransOeste,17,21,Parque Esperança,14175.0
+TransOeste,17,22,Cândido Magalhães,14962.0
+TransOeste,17,23,Campo Grande,16427.0
+TransCarioca,35,0,Terminal Alvorada,0.0
+TransCarioca,35,1,Lourenço Jorge,1483.0
+TransCarioca,35,2,Aeroporto de Jacarepaguá,2103.0
+TransCarioca,35,3,Via Parque,2664.0
+TransCarioca,35,4,Centro Metropolitano,4051.0
+TransCarioca,35,5,Rede Sarah,5177.0
+TransCarioca,35,6,Rio 2,5854.0
+TransCarioca,35,7,Pedro Corrêa,6967.0
+TransCarioca,35,8,Curicica,7923.0
+TransCarioca,35,9,Praça do Bandolim,8459.0
+TransCarioca,35,10,Arroio Pavuna,9202.0
+TransCarioca,35,11,Vila Sapê - IV Centenário,9652.0
+TransCarioca,35,12,Recanto das Palmeiras - Jardim São Luiz,10148.0
+TransCarioca,35,13,Divina Providência,11008.0
+TransCarioca,35,14,Merck,11632.0
+TransCarioca,35,15,André Rocha,12300.0
+TransCarioca,35,16,Taquara,12849.0
+TransCarioca,35,17,Aracy Cabral,13705.0
+TransCarioca,35,18,Tanque,14537.0
+TransCarioca,35,19,Ipase,15894.0
+TransCarioca,35,20,Praça Seca,16777.0
+TransCarioca,35,21,Capitão Menezes,17482.0
+TransCarioca,35,22,Pinto Teles,18056.0
+TransCarioca,35,23,Campinho,18882.0
+TransCarioca,35,24,Terminal Paulo da Portela,19767.0
+TransCarioca,42,0,Madureira - Manaceia,0.0
+TransCarioca,42,1,Mercadão de Madureira,894.0
+TransCarioca,42,2,Otaviano,1406.0
+TransCarioca,42,3,Vila Queiroz,2066.0
+TransCarioca,42,4,Vaz Lobo,2695.0
+TransCarioca,42,5,Marambaia,3621.0
+TransCarioca,42,6,Vicente de Carvalho,4522.0
+TransCarioca,42,7,Vila Kosmos - Nossa Senhora do Carmo,5078.0
+TransCarioca,42,8,Pedro Taques,6431.0
+TransCarioca,42,9,Praça do Carmo,6916.0
+TransCarioca,42,10,Guaporé,7467.0
+TransCarioca,42,11,Pastor José Santos,8173.0
+TransCarioca,42,12,Penha II,8980.0
+TransCarioca,42,13,Ibiapina,9437.0
+TransCarioca,42,14,Olaria - Cacique de Ramos,10467.0
+TransCarioca,42,15,Cardoso de Moraes - Viúva Garcia,11738.0
+TransCarioca,42,16,Santa Luzia,12349.0
+TransCarioca,42,17,Maré,13909.0
+TransCarioca,42,18,Terminal Aroldo Melodia,15436.0
+TransCarioca,42,19,Galeão - Tom Jobim 2,20111.0
+TransCarioca,42,20,Galeão - Tom Jobim 1,21617.0
+TransOlímpica,51,0,Terminal Deodoro,0.0
+TransOlímpica,51,1,Vila Militar,2116.0
+TransOlímpica,51,2,São José de Magalhães Bastos,3554.0
+TransOlímpica,51,3,Padre João Chribbin,4841.0
+TransOlímpica,51,4,Marechal Fontenelle,6276.0
+TransOlímpica,51,5,Boiuna,9740.0
+TransOlímpica,51,6,Outeiro Santo,11225.0
+TransOlímpica,51,7,Colônia - Museu Bispo do Rosário,12708.0
+TransOlímpica,51,8,Ventura,13563.0
+TransOlímpica,51,9,Leila Diniz,14220.0
+TransOlímpica,51,10,Asa Branca,15564.0
+TransOlímpica,51,11,Minha Praia,16080.0
+TransOlímpica,51,12,Morro do Outeiro,16612.0
+TransOlímpica,51,13,Riocentro,17577.0
+TransOlímpica,51,14,Olof Palme,18240.0
+TransOlímpica,51,15,Ilha Pura,19397.0
+TransOlímpica,51,16,Tapebuias,21127.0
+TransOlímpica,51,17,Catedral do Recreio,21710.0
+TransOlímpica,51,18,Terminal Paralímpico Recreio,22569.0
+TransBrasil,60,0,Terminal Deodoro,0.0
+TransBrasil,60,1,Guadalupe,2101.0
+TransBrasil,60,2,Jardim Guadalupe,2954.0
+TransBrasil,60,3,Fazenda Botafogo,4980.0
+TransBrasil,60,4,CEASA - Irajá,7232.0
+TransBrasil,60,5,Vigário Geral - Praça Dois,9809.0
+TransBrasil,60,6,Cidade Alta,11562.0
+TransBrasil,60,7,Mercado São Sebastião,12560.0
+TransBrasil,60,8,Lobo Júnior,14230.0
+TransBrasil,60,9,Marinha Mercante,15849.0
+TransBrasil,60,10,Piscinão de Ramos,16847.0
+TransBrasil,60,11,Rubens Vaz,18087.0
+TransBrasil,60,12,Baixa do Sapateiro,18937.0
+TransBrasil,60,13,Hospital de Bonsucesso - CPOR,19519.0
+TransBrasil,60,14,Fiocruz,20673.0
+TransBrasil,60,15,Benfica,21887.0
+TransBrasil,60,16,Vasco da Gama,23320.0
+TransBrasil,60,17,INTO,24692.0
+TransBrasil,60,18,Terminal Gentileza,25183.0
+TransBrasil,70,0,Terminal Margaridas,0.0
+TransBrasil,70,1,Vigário Geral - Praça Dois,2021.0
+TransBrasil,70,2,Cidade Alta,3765.0
+TransBrasil,70,3,Mercado São Sebastião,4758.0
+TransBrasil,70,4,Lobo Júnior,6430.0
+TransBrasil,70,5,Marinha Mercante,8052.0
+TransBrasil,70,6,Piscinão de Ramos,9045.0
+TransBrasil,70,7,Rubens Vaz,10289.0
+TransBrasil,70,8,Baixa do Sapateiro,11137.0
+TransBrasil,70,9,Hospital de Bonsucesso - CPOR,11719.0
+TransBrasil,70,10,Fiocruz,12876.0
+TransBrasil,70,11,Benfica,14090.0
+TransBrasil,70,12,Vasco da Gama,15529.0
+TransBrasil,70,13,INTO,16894.0
+TransBrasil,70,14,Terminal Gentileza,17499.0
