@@ -4,35 +4,123 @@
   ],
   "hours": [
     7,
-    8
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
   ],
-  "km": 16067.39,
-  "bus_hours": 539.09,
+  "km": 90693.74,
+  "bus_hours": 3124.27,
   "kmh": {
-    "Morning peak (6h to 9h)": 29.8
+    "Morning peak (6h to 9h)": 29.75,
+    "Midday (10h to 15h)": 28.22,
+    "Afternoon peak (16h to 19h)": 29.35
   },
   "corridors": {
+    "Afternoon peak (16h to 19h)": {
+      "TransBrasil": 39.36,
+      "TransCarioca": 23.19,
+      "TransOeste": 28.05,
+      "TransOlímpica": 36.77
+    },
+    "Midday (10h to 15h)": {
+      "TransBrasil": 34.84,
+      "TransCarioca": 22.92,
+      "TransOeste": 28.33,
+      "TransOlímpica": 37.32
+    },
     "Morning peak (6h to 9h)": {
-      "TransBrasil": 39.44,
-      "TransCarioca": 23.58,
-      "TransOeste": 29.02,
-      "TransOlímpica": 37.55
+      "TransBrasil": 39.42,
+      "TransCarioca": 23.54,
+      "TransOeste": 28.97,
+      "TransOlímpica": 37.43
     }
   },
-  "peak": {},
+  "peak": {
+    "Morning peak (6h to 9h)": {
+      "most_slowed": {
+        "corridor": "TransOlímpica",
+        "way": 1,
+        "peak_kmh": 35.33,
+        "rest_kmh": 36.32,
+        "percent": -2.71,
+        "low": -8.15,
+        "high": 4.0
+      },
+      "proven": 0,
+      "compared": 8,
+      "same_lines": {
+        "percent": 1.61,
+        "share_of_hours": 0.83
+      }
+    },
+    "Afternoon peak (16h to 19h)": {
+      "most_slowed": {
+        "corridor": "TransOlímpica",
+        "way": -1,
+        "peak_kmh": 35.54,
+        "rest_kmh": 38.35,
+        "percent": -7.33,
+        "low": -12.19,
+        "high": -2.87
+      },
+      "proven": 2,
+      "compared": 8,
+      "same_lines": {
+        "percent": -3.05,
+        "share_of_hours": 0.84
+      }
+    }
+  },
   "worst": {
     "Morning peak (6h to 9h)": {
-      "buses": 26.36,
-      "freed": 15.01,
+      "buses": 27.01,
+      "freed": 15.51,
       "km": 6.83,
-      "all_buses": 354.98,
+      "all_buses": 362.93,
       "first": {
         "corridor": "TransOeste",
         "from_station": "Bosque da Barra",
         "to_station": "Terminal Alvorada",
         "way": 1,
-        "kmh": 12.13,
-        "typical": 29.02
+        "kmh": 11.93,
+        "typical": 28.97
+      }
+    },
+    "Midday (10h to 15h)": {
+      "buses": 13.37,
+      "freed": 6.87,
+      "km": 7.91,
+      "all_buses": 179.51,
+      "first": {
+        "corridor": "TransOeste",
+        "from_station": "Bosque da Barra",
+        "to_station": "Terminal Alvorada",
+        "way": 1,
+        "kmh": 14.7,
+        "typical": 28.33
+      }
+    },
+    "Afternoon peak (16h to 19h)": {
+      "buses": 26.04,
+      "freed": 13.89,
+      "km": 8.27,
+      "all_buses": 361.71,
+      "first": {
+        "corridor": "TransOeste",
+        "from_station": "Bosque da Barra",
+        "to_station": "Terminal Alvorada",
+        "way": 1,
+        "kmh": 10.61,
+        "typical": 28.05
       }
     }
   },
@@ -40,13 +128,54 @@
     "Morning peak (6h to 9h)": {
       "lines": 29,
       "late": 3,
-      "percent": 8.56,
+      "percent": 8.46,
       "worst": {
         "line": "67",
-        "kmh": 23.3,
+        "kmh": 23.25,
         "plan": 29.65,
-        "percent": -21.42
+        "percent": -21.57
+      }
+    },
+    "Midday (10h to 15h)": {
+      "lines": 21,
+      "late": 3,
+      "percent": 4.48,
+      "worst": {
+        "line": "68",
+        "kmh": 16.46,
+        "plan": 26.49,
+        "percent": -37.87
+      }
+    },
+    "Afternoon peak (16h to 19h)": {
+      "lines": 31,
+      "late": 3,
+      "percent": 11.18,
+      "worst": {
+        "line": "42",
+        "kmh": 17.36,
+        "plan": 22.82,
+        "percent": -23.9
       }
     }
-  }
+  },
+  "always_worst": [
+    {
+      "corridor": "TransOeste",
+      "from_station": "Bosque da Barra",
+      "to_station": "Terminal Alvorada",
+      "way": 1
+    },
+    {
+      "corridor": "TransCarioca",
+      "from_station": "Terminal Alvorada",
+      "to_station": "Lourenço Jorge",
+      "way": 1
+    }
+  ],
+  "always_late": [
+    "42",
+    "67",
+    "68"
+  ]
 }
