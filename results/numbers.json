@@ -1,0 +1,51 @@
+{
+  "days": [
+    "2026-12-22"
+  ],
+  "hours": [
+    7
+  ],
+  "km": 4333.24,
+  "bus_hours": 141.65,
+  "kmh": {
+    "Morning peak (6h to 9h)": 30.59
+  },
+  "corridors": {
+    "Morning peak (6h to 9h)": {
+      "TransBrasil": 40.28,
+      "TransCarioca": 24.23,
+      "TransOeste": 30.16,
+      "TransOlímpica": 36.7
+    }
+  },
+  "peak": {},
+  "worst": {
+    "Morning peak (6h to 9h)": {
+      "buses": 20.69,
+      "freed": 10.46,
+      "km": 6.93,
+      "all_buses": 261.32,
+      "first": {
+        "corridor": "TransOeste",
+        "from_station": "Bosque da Barra",
+        "to_station": "Terminal Alvorada",
+        "way": 1,
+        "kmh": 15.09,
+        "typical": 30.16
+      }
+    }
+  },
+  "plan": {
+    "Morning peak (6h to 9h)": {
+      "lines": 26,
+      "late": 2,
+      "percent": 9.47,
+      "worst": {
+        "line": "42",
+        "kmh": 17.2,
+        "plan": 22.04,
+        "percent": -21.99
+      }
+    }
+  }
+}
