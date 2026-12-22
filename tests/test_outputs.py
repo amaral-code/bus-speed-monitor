@@ -5,7 +5,7 @@ from pathlib import Path
 
 import pytest
 
-from analysis.run import DAYS
+from analysis.run import DAYS, UNTIL
 from dashboard.build import build
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -21,7 +21,7 @@ def test_dashboard_file_is_current():
 
 
 def test_study_uses_only_its_days():
-    assert N["days"] == DAYS
+    assert N["days"] == DAYS and max(N["hours"]) == UNTIL - 1
 
 
 def test_speeds_are_possible():

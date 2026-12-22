@@ -18,7 +18,7 @@
 
 **Each line against itself.** TransBrasil looked 20% faster in the afternoon peak in one direction. A different mix of lines can cause that without any change on the road. So the peak is also measured with each line at its own midday speed. The result went from 4% faster to 3% slower.
 
-**The study is fixed, the dashboard moves.** The numbers of the README come from the days in `DAYS` (`analysis/run.py`). The dashboard uses every day stored.
+**The study is fixed, the dashboard moves.** The numbers of the README come from the days in `DAYS`, until 19h (`analysis/run.py`). The dashboard uses every day stored.
 
 **Two collections of the same day.** For each hour, the one that saw more bus-hours stays. This is how a local collection and the one on GitHub live together.
 

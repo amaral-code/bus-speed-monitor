@@ -10,7 +10,7 @@
 
 ## Executive summary
 
-91 thousand km of trips measured on Tuesday, 22 December 2026, from 7:36 to 19:08, with one request a minute.
+89 thousand km of trips measured on Tuesday, 22 December 2026, from 7:36 to 19:00, with one request a minute.
 
 1. **The problem is the place, not the hour.** Buses run at 30 km/h in the morning peak, 28 at midday and 29 in the afternoon peak, stops included. The mix of lines changes during the day, and that hides part of the effect. With each line compared only with itself, the afternoon peak is 3% slower than midday and the morning peak is 2% faster.
 2. **Five stretches hold 26 of the 362 buses that run in the afternoon peak**, and 27 of 363 in the morning. At the usual speed of their corridors, 14 of the 26 would be free to run more trips. Two stretches are among the five worst in the morning, at midday and in the afternoon, and both touch Terminal Alvorada. The worst is Bosque da Barra to Terminal Alvorada, at 11 km/h against 28 in the whole TransOeste.
@@ -63,7 +63,7 @@ Positions: open feed of the BRT, City of Rio de Janeiro ([data.rio](https://www.
 
 **Pergunta:** quais trechos dos corredores de ônibus do Rio devem ser arrumados primeiro?
 
-- Foram 91 mil km de viagens medidos em 22/12/2026, das 7h36 às 19h08.
+- Foram 89 mil km de viagens medidos em 22/12/2026, das 7h36 às 19h.
 - O problema é o lugar, não a hora: 30 km/h no pico da manhã, 28 ao meio-dia e 29 no pico da tarde. Comparando cada linha com ela mesma, o pico da tarde é só 3% mais lento que o meio-dia.
 - Cinco trechos seguram 26 dos 362 ônibus do pico da tarde. O pior é Bosque da Barra – Terminal Alvorada, a 11 km/h.
 - As linhas 42, 67 e 68 andam mais de 10% abaixo do horário planejado o dia todo.

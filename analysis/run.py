@@ -10,13 +10,15 @@ from analysis.speed import GROUPS, ROOT, axis, cuts, network
 RESULTS = ROOT / "results"
 CITY = "rio"
 DAYS = ["2026-12-22"]  # days of the study; the dashboard goes on with every day collected after them
+UNTIL = 19  # the study ends at 19h; later collections of the same day do not change it
 PERIODS = {"Morning peak (6h to 9h)": [6, 7, 8], "Midday (10h to 15h)": [10, 11, 12, 13, 14], "Afternoon peak (16h to 19h)": [16, 17, 18], "Night (20h to 22h)": [20, 21]}
 WORST, ENOUGH = 5, 0.5  # segments in the recommendation; bus-hours a cell needs to be shown
 
 
 def load(name: str, days: list[str] | None = None) -> pd.DataFrame:
     folders = [f for f in sorted((ROOT / "data" / "speed" / CITY).iterdir()) if days is None or f.name in days]
-    return pd.concat([pd.read_parquet(f / f"{name}.parquet") for f in folders], ignore_index=True)
+    d = pd.concat([pd.read_parquet(f / f"{name}.parquet") for f in folders], ignore_index=True)
+    return d if days is None else d[d.hour < UNTIL].reset_index(drop=True)
 
 
 def period(hour: pd.Series) -> pd.Series:
