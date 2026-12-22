@@ -1,5 +1,9 @@
 corridor,hour,km,hours,kmh
-TransBrasil,7,996.11,24.73,40.28
-TransCarioca,7,1100.26,45.42,24.23
-TransOeste,7,1785.15,59.20,30.16
-TransOlímpica,7,451.73,12.31,36.70
+TransBrasil,7,1176.82,29.18,40.33
+TransBrasil,8,2362.26,60.55,39.01
+TransCarioca,7,1313.26,54.11,24.27
+TransCarioca,8,2683.14,115.35,23.26
+TransOeste,7,2117.83,70.76,29.93
+TransOeste,8,4616.79,161.28,28.63
+TransOlímpica,7,554.00,15.00,36.94
+TransOlímpica,8,1243.29,32.86,37.83
