@@ -141,7 +141,7 @@ const draw = {
     [...d.roads].sort((a, b) => (b.v ?? 999) - (a.v ?? 999)).forEach(r => svg.append(
       $('polyline', { points: xy(r.xy), fill: 'none', stroke: paint(r.v), 'stroke-width': 5, 'stroke-linejoin': 'round', 'stroke-linecap': 'round' }),
       $('polyline', { points: xy(r.xy), fill: 'none', stroke: 'transparent', 'stroke-width': 16, onpointermove: e => show(e, r.label, [['', fmt(r.v, c.format)], ...r.notes.map(n => ['', n])]), onpointerleave: hide })));
-    d.places.forEach(p => svg.append($('text', { x: p.x * k + 10, y: p.y * k + 10, 'text-anchor': p.a || 'middle' }, p.t)));
+    d.places.filter(p => width > 520 || !p.minor).forEach(p => svg.append($('text', { x: p.x * k + 10, y: p.y * k + 10, 'text-anchor': p.a || 'middle' }, p.t)));
     const x0 = 10, steps = 24;
     for (let i = 0; i < steps; i++) svg.append($('rect', { x: x0 + i * 6, y: H - 14, width: 6, height: 7, fill: paint(lo + (hi - lo) * (i + .5) / steps) }));
     svg.append($('text', { x: x0 + steps * 6 + 8, y: H - 7 }, `${fmt(lo, { d: 0 })} to ${fmt(hi, c.format)}`));

@@ -16,6 +16,8 @@ ORDER = ["TransOeste", "TransCarioca", "TransOlímpica", "TransBrasil"]
 PLACES = {"Santa Cruz": ("Santa Cruz", "start", 1500), "Campo Grande": ("Campo Grande", "middle", 1100), "Terminal Alvorada": ("Alvorada", "middle", -1300), "Terminal Jardim Oceânico": ("Jardim Oceânico", "end", -1300),
           "Terminal Deodoro": ("Deodoro", "middle", 1100), "Terminal Gentileza": ("Gentileza", "end", 1400), "Galeão - Tom Jobim 1": ("Galeão", "middle", 1100), "Madureira - Manaceia": ("Madureira", "end", -1300), "Pontal": ("Pontal", "middle", -1300)}
 
+MINOR = {"Campo Grande", "Jardim Oceânico", "Madureira", "Pontal"}  # not written on small screens
+
 
 def title(r) -> str:
     return f"{r.from_station} – {r.to_station}"
@@ -34,7 +36,7 @@ def geometry(net: dict, names: pd.DataFrame) -> tuple[dict, list, list, tuple]:
     every = np.vstack(list(lines.values()))
     west, south, east, north = *every.min(axis=0), *every.max(axis=0)
     flat = {k: " ".join(f"{x - west:.0f},{north - y + 1500:.0f}" for x, y in v) for k, v in lines.items()}
-    marks = [{"x": round(x - west), "y": round(north - y + 1500 - PLACES[s][2]), "t": PLACES[s][0], "a": PLACES[s][1]} for s, x, y in places]
+    marks = [{"x": round(x - west), "y": round(north - y + 1500 - PLACES[s][2]), "t": PLACES[s][0], "a": PLACES[s][1], "minor": PLACES[s][0] in MINOR} for s, x, y in places]
     return flat, marks, [round(east - west), round(north - south + 3000)]
 
 
