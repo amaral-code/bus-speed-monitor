@@ -50,6 +50,24 @@ def slower(corridor: pd.DataFrame, peak: str, rest: str, repeats: int = 2000) ->
     return pd.DataFrame(rows)
 
 
+def same_lines(lines: pd.DataFrame, peak: str, rest: str) -> dict:
+    """The mix of lines changes in the peak and moves the average by itself. Here each line is compared only with itself."""
+    d = lines.assign(period=period(lines.hour))
+    t = d.groupby(["line", "direction", "period"])[["km", "hours"]].sum().unstack("period")
+    both = t[(t["hours"][peak] >= 1) & (t["hours"][rest] >= 1)]
+    expected = (both["km"][peak] * both["hours"][rest] / both["km"][rest]).sum()  # hours of the peak at the speed of midday
+    return {"percent": 100 * (expected / both["hours"][peak].sum() - 1), "share_of_hours": both["hours"][peak].sum() / t["hours"][peak].sum()}
+
+
+def always_worst(tables: dict[str, pd.DataFrame]) -> list[dict]:
+    """Stretches among the worst of every period."""
+    key = ["corridor", "piece", "segment", "way"]
+    first, *others = (t.head(WORST) for t in tables.values())
+    for t in others:
+        first = first.merge(t[key], on=key)
+    return first[["corridor", "from_station", "to_station", "way"]].to_dict("records")
+
+
 def segments(d: pd.DataFrame, names: pd.DataFrame, when: str, clock: pd.DataFrame) -> pd.DataFrame:
     """Speed of each segment in a period, and the buses it holds: bus-hours in one hour of clock."""
     d = d[period(d.hour) == when]
@@ -111,7 +129,7 @@ def summary(days: list[str] | None = None) -> dict:
         "days": sorted(corridor.day.unique()), "hours": sorted(int(h) for h in corridor.hour.unique()), "km": corridor.km.sum(), "bus_hours": corridor.hours.sum(), "periods": seen,
         "by_hour": speed(corridor, ["corridor", "hour"]), "all_by_period": speed(corridor.assign(period=period(corridor.hour)), ["period"]),
         "by_period": speed(corridor.assign(period=period(corridor.hour)), ["corridor", "period"]),
-        "slower": {p: slower(corridor, p, rest) for p in peaks},
+        "slower": {p: slower(corridor, p, rest) for p in peaks}, "same_lines": {p: same_lines(line, p, rest) for p in peaks},
         "segments": {p: segments(segment, names, p, clock) for p in seen}, "segment_hour": speed(segment, ["corridor", "piece", "segment", "hour"]).merge(names, on=["corridor", "piece", "segment"]),
         "plan": {p: against_plan(line, plan, p) for p in seen}, "names": names,
     }
@@ -123,13 +141,16 @@ def numbers(s: dict) -> dict:
            "corridors": {p: g.set_index("corridor").kmh.to_dict() for p, g in s["by_period"].groupby("period") if p in s["periods"]}, "peak": {}}
     for p, t in s["slower"].items():
         first = t.sort_values("percent").iloc[0]
-        out["peak"][p] = {"most_slowed": first.to_dict(), "proven": int((t.high < 0).sum()), "compared": len(t)}
+        out["peak"][p] = {"most_slowed": first.to_dict(), "proven": int((t.high < 0).sum()), "compared": len(t), "same_lines": s["same_lines"][p]}
     for p in s["periods"]:
         top, plan = s["segments"][p].head(WORST), s["plan"][p]
         out.setdefault("worst", {})[p] = {"buses": top.buses.sum(), "freed": top.buses_freed.sum(), "km": ((top.end - top.start) / 1000).sum(), "all_buses": s["segments"][p].buses.sum(),
                                           "first": {k: top.iloc[0][k] for k in ("corridor", "from_station", "to_station", "way", "kmh", "typical")}}
         out.setdefault("plan", {})[p] = {"lines": len(plan), "late": int((plan.percent < -10).sum()), "percent": 100 * (plan.planned_hours.sum() / plan.hours.sum() - 1),
                                          "worst": plan.iloc[0][["line", "kmh", "plan", "percent"]].to_dict()}
+    out["always_worst"] = always_worst(s["segments"])
+    late = [set(t[t.percent < -10].line) for t in s["plan"].values()]
+    out["always_late"] = sorted(set.intersection(*late))
     return rounded(out)
 
 

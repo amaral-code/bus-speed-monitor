@@ -85,6 +85,13 @@ def test_peak_effect_is_recovered():
     assert r.percent == pytest.approx(-20, abs=1.5) and r.low < r.percent < r.high < 0
 
 
+def test_another_mix_of_lines_does_not_look_like_speed():
+    rows = [("express", 17, 40, 9), ("express", 11, 40, 1), ("local", 17, 18, 5), ("local", 11, 20, 5)]  # line, hour, km/h, hours
+    d = pd.DataFrame([{"line": n, "direction": 0, "hour": h, "km": v * t, "hours": float(t)} for n, h, v, t in rows])
+    r = run.same_lines(d, "Afternoon peak (16h to 19h)", "Midday (10h to 15h)")
+    assert r["percent"] == pytest.approx(100 * ((9 + 4.5) / 14 - 1)) and r["share_of_hours"] == 1
+
+
 def test_buses_held_use_the_time_really_collected():
     d = pd.DataFrame({"day": "d", "hour": 7, "corridor": "C", "piece": "1", "segment": [0, 1], "way": 1, "km": [10.0, 90.0], "hours": [1.0, 1.0]})
     names = pd.DataFrame({"corridor": "C", "piece": "1", "segment": [0, 1], "start": 0, "end": 1000, "from_station": "a", "to_station": "b"})
